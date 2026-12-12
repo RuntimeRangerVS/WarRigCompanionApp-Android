@@ -38,6 +38,7 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 - [Troubleshooting](#troubleshooting)
 - [Roadmap](#roadmap)
 - [Support the project](#support-the-project)
+- [Thanks](#thanks)
 - [Disclaimer](#disclaimer)
 - [License](#license)
 
@@ -77,7 +78,7 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - **Picture-in-picture:** keep the camera in a small floating window
 - **Picture adjustments:** brightness, contrast, saturation and more, where the camera supports them
 - **Saver mode:** a still picture every 1.5 s to save battery and Wi-Fi (off by default), and an automatic **data saver** away from home
-- **Camera resolution and frame rate** set from the app, with a backup of the old settings
+- **Camera resolution and frame rate** set from the app: only the sizes your camera supports are offered, and the old setting goes back on by itself if the camera gives no picture
 - **Live print notification:** progress bar, layer and time left on your lock screen, with **Pause / Resume**, **Light** and **Stop print** buttons
 - **First-layer check:** an alert with a camera photo when the first layer is done, with an option to pause after layer 1
 - **"Almost done" alert** about 10 minutes before a print finishes
@@ -103,15 +104,17 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
   - **Tools:** clean nozzle, cut filament, park head, self test (boards, homing, heaters, fans, sensors, network)
   - **Levelling:** full calibration (pick Z tilt, bed mesh and resonance on WarRig printers), bed level and mesh, Z tilt or quad gantry, Z offset, bed screws, probe accuracy and a visual bed mesh
   - **Tuning:** Live Tune, input shaper with its saved result, PID, pressure advance, flow, extruder steps, skew correction, retraction and a tuning tower (pressure advance, nozzle temperature, retraction length or speed). On WarRig printers the results can be kept for every print
+  - **Tuning results:** phase correction, input shaper and homing sensitivity as measured on a WarRig printer (Toolbox › Tuning), shown at the top of Calibration
   - **Air and drying:** the air system (Auto / Cooling / Heating / Off) and drying filament on the bed
 - Console for advanced users, behind a beginner warning
-- **Printer logs:** after a failed print, read, search and share the Klipper, Moonraker and WarRig screen logs
-- **Error helper:** explains printer errors in plain words and suggests what to try
+- **Printer logs:** when the printer stops, open the Klipper, Moonraker and WarRig screen logs from the error card and search them
+- **Error helper:** explains printer errors in plain words, including which board stopped the printer (filament box, toolhead or main board), and suggests what to try
 - Emergency stop and firmware restart
 
 ### QIDI BOX and other filament units
 - Every slot, and the external spool, shown as a **3D spool in its real filament colour**, with material, colour name and grams left; the loaded slot is marked IN NOZZLE
-- **Load, unload and eject** filament from your phone
+- **Load, unload and eject** filament from your phone. On WarRig printers an ejected slot shows empty until a new spool goes in
+- **External spool:** load, unload, **Feed** (feeds and flushes 80 mm, like Load EXT on the printer screen) and **Retract** (pulls the filament out of the gears without cutting)
 - **Dry while you print**, kept at a safe temperature for the loaded filament
 - **Spool-turning drying** (QIDI's own program) once all filament is ejected and the ends are secured
 - **Auto-dry:** starts the dryer when humidity goes over your limit, for a set time
@@ -164,7 +167,7 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 
 ## Download and install
 
-1. Open the [latest release](https://github.com/RuntimeRangerVS/WarRigCompanionApp/releases/latest) and download the `.apk` file to your phone.
+1. Open the [latest release](https://github.com/RuntimeRangerVS/WarRigCompanionApp-Android/releases/latest) and download the `.apk` file to your phone.
 2. Open it. If Android asks, allow installing apps from your browser or file manager.
 3. Open **WarRig Companion**.
 
@@ -301,6 +304,12 @@ WarRig Companion is free. If it helps you, you can buy me a coffee:
 
 ---
 
+## Thanks
+
+With thanks to the members of the **Qidi Tech 3D Printers** Facebook Group for testing, ideas and bug reports.
+
+---
+
 ## Disclaimer
 
 WarRig Companion is provided **as is**, with no warranty of any kind. You use it at your own risk.
@@ -320,6 +329,6 @@ By installing or using the app you accept these terms.
 
 **Copyright © 2026 RuntimeRangerVS. All rights reserved.**
 
-WarRig Companion is closed source. You're welcome to download the official app builds from [Releases](https://github.com/RuntimeRangerVS/WarRigCompanionApp/releases) and use them on your own devices. Copying, modifying or redistributing the app, its code or its graphics isn't allowed without permission. See [LICENSE](LICENSE) for the full terms.
+WarRig Companion is closed source. You're welcome to download the official app builds from [Releases](https://github.com/RuntimeRangerVS/WarRigCompanionApp-Android/releases) and use them on your own devices. Copying, modifying or redistributing the app, its code or its graphics isn't allowed without permission. See [LICENSE](LICENSE) for the full terms.
 
 WarRig Companion is an independent project. It is not made, endorsed or supported by QIDI Technology. QIDI, Klipper and Moonraker names are used only to describe compatibility.
