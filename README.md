@@ -16,7 +16,7 @@
 Works with 3D printers running open source klipper, and with WarRig firmware once it is released. Does NOT work with bambu printers and printers running ValveOil. Auto blocks in place
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/upcoming-1.4.5-FF8709)
+![Version](https://img.shields.io/badge/upcoming-1.4.6-FF8709)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
 <a href="https://buymeacoffee.com/warrigdev"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge" alt="Buy me a coffee"></a>
@@ -27,7 +27,7 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ## Contents
 
-- [What's new in 1.4.5](#whats-new-in-145)
+- [What's new in 1.4.6](#whats-new-in-146)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -43,10 +43,14 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ---
 
-## What's new in 1.4.5
+## What's new in 1.4.6
 
-- **Clearer help when the printer stops.** Says whether the filament box, the toolhead board or a missing board stopped it, and what to check, like WarRig V1.3.26.
-- **Thanks on the start-up screen.** With thanks to the members of the Qidi Tech 3D Printers Facebook Group.
+Matches WarRig V1.3.39.
+
+- **Eject clears the slot.** After an eject, the slot shows empty until a new spool goes in.
+- **Feed for the external spool.** Feeds and flushes 80 mm, like the last step of Load EXT on the printer screen.
+- **Tuning results.** Calibration shows phase correction, input shaper and homing sensitivity, as measured on the printer.
+- **Updated stop help.** Mentions phase correction instead of motor tuning.
 
 ## Supported printers
 
