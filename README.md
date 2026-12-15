@@ -16,7 +16,7 @@
 Works with 3D printers running open source klipper, and with WarRig firmware once it is released. Does NOT work with bambu printers and printers running ValveOil. Auto blocks in place
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/upcoming-1.4.6-FF8709)
+![Version](https://img.shields.io/badge/upcoming-1.4.7-FF8709)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
 <a href="https://buymeacoffee.com/warrigdev"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge" alt="Buy me a coffee"></a>
@@ -27,7 +27,7 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ## Contents
 
-- [What's new in 1.4.6](#whats-new-in-146)
+- [What's new in 1.4.7](#whats-new-in-147)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -44,14 +44,17 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ---
 
-## What's new in 1.4.6
+## What's new in 1.4.7
 
-Matches WarRig V1.3.39.
+Matches WarRig V1.3.56.
 
-- **Eject clears the slot.** After an eject, the slot shows empty until a new spool goes in.
-- **Feed for the external spool.** Feeds and flushes 80 mm, like the last step of Load EXT on the printer screen.
-- **Tuning results.** Calibration shows phase correction, input shaper and homing sensitivity, as measured on the printer.
-- **Updated stop help.** Mentions phase correction instead of motor tuning.
+- **Pause at layer.** While printing, pick up to 5 layers where the print pauses, for magnets, nuts or a colour change.
+- **Files show the material a print really uses.** PLA, or PLA/ABS for two, not just filament 1.
+- **More print options.** Clean air, Part ready alert and Auto power off, the same as the printer screen. Print watch on the printer is shown locked until it's ready.
+- **Start options.** Anti-ooze start, Slicer slots and the five Filament & movement switches.
+- **Chamber Z** in the tuning results.
+- **Filament changes are not run-outs.** A colour change no longer sets off the "Filament ran out" alert.
+- **Removed, like on the printer screen:** Skew correction, Tuning tower, Retraction, Firmware retraction and Maker's cloud link off (now LAN only on the printer).
 
 ## Supported printers
 
@@ -99,11 +102,12 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - Case light on/off, including Klipper pin and LED-strip lights
 - **Printer info tab** at the bottom of Home: CPU temperature and memory at a glance; pull it up for firmware, Klipper and Moonraker versions, load, storage and more
 - **Skip a failed part mid-print** (exclude object) from a plate map
+- **Pause at layer** (WarRig): up to 5 layers where the print pauses, for magnets, nuts or a colour change
 - **Live Tune:** adjust flow, speed, pressure advance and Z offset mid-print and see the effect straight away
 - **Calibration** in one list, grouped like the WarRig printer screen's Toolbox:
   - **Tools:** clean nozzle, cut filament, park head, self test (boards, homing, heaters, fans, sensors, network)
   - **Levelling:** full calibration (pick Z tilt, bed mesh and resonance on WarRig printers), bed level and mesh, Z tilt or quad gantry, Z offset, bed screws, probe accuracy and a visual bed mesh
-  - **Tuning:** Live Tune, input shaper with its saved result, PID, pressure advance, flow, extruder steps, skew correction, retraction and a tuning tower (pressure advance, nozzle temperature, retraction length or speed). On WarRig printers the results can be kept for every print
+  - **Tuning:** Live Tune, input shaper with its saved result, PID, pressure advance, flow, extruder steps. On WarRig printers the results can be kept for every print
   - **Tuning results:** phase correction, input shaper and homing sensitivity as measured on a WarRig printer (Toolbox › Tuning), shown at the top of Calibration
   - **Air and drying:** the air system (Auto / Cooling / Heating / Off) and drying filament on the bed
 - Console for advanced users, behind a beginner warning
@@ -160,7 +164,7 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - **App backup and restore:** move all your settings to a new phone, with an optional weekly backup
 - **This print only:** bed mesh, Z tilt, filament reload and "back to the tube" for one print, applied by the printer screen
 - **Start modes** (Stock, Quick, Fastest, Custom), the same as the printer screen
-- **Print options** shared with the printer screen and the OrcaSlicer plugin, kept in step live: bed mesh choice, Z tilt before the nozzle clean, TPU speed, first layer bed boost per plate, heat soak, firmware retraction, skew correction, power-loss resume, light off after print, timelapse, build plate and plate offsets, and the system switches including Faster probing moves
+- **Print options** shared with the printer screen and the OrcaSlicer plugin, kept in step live: bed mesh choice, Z tilt before the nozzle clean, TPU speed, first layer bed boost per plate, heat soak, power-loss resume, light off after print, Clean air, Part ready alert, Auto power off, Anti-ooze start, Slicer slots, Filament & movement, timelapse, build plate and plate offsets, and the system switches including Faster probing moves
 - **Automatic update check** when the app opens; updates download in the app and the old file is deleted after installing
 
 ---
