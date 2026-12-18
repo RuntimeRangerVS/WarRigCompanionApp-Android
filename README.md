@@ -18,7 +18,7 @@
 
 **The Android app for your 3D printer.** Watch, control and look after your printer and BOX from your phone, with safety features that keep watching even when the app is closed.
 
-Works with 3D printers running open-source Klipper, and with the WarRig Firmware Mod for QIDI printers. It does **not** work with Bambu Lab printers or printers running ValveOil; those are blocked automatically.
+Works with 3D printers running open-source Klipper, and with the WarRig Firmware Mod for QIDI printers. It does **not** work with Bambu Lab printers or printers running unsupported third-party firmware; those are blocked automatically.
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
 ![Version](https://img.shields.io/badge/upcoming-1.4.8-FF8709)
@@ -57,6 +57,7 @@ Matches WarRig V1.4.04.
 - **Start .gcode.3mf files.** Files sent from QIDI Studio and OrcaSlicer now start from Files. If a file can't start, the file details say why.
 - **Measured PA.** A new print option that uses the pressure advance you measured on the printer for the print's material.
 - **Update checks** now come from this repository's new name.
+- **Stronger check for unsupported third-party firmware.** It now covers the QIDI Q2 and Q2C too.
 
 ## Supported printers
 
