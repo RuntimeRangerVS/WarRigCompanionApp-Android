@@ -5,18 +5,23 @@
 </p>
 
 <p align="center">
-  <img src="docs/promo/your-printer-live.png" alt="Your printer, live" width="24%">
-  <img src="docs/promo/features.png" alt="Everything your printer needs in one app" width="24%">
-  <img src="docs/promo/lock-screen.png" alt="Close the app, keep watching" width="24%">
-  <img src="docs/promo/story.png" alt="Your printer, in your pocket" width="18%">
+  <img src="docs/promo/whats-new.png" alt="New in 1.4.8" width="32%">
+  <img src="docs/promo/your-printer-live.png" alt="Your printer, live" width="32%">
+  <img src="docs/promo/print-farm.png" alt="Run a print farm from your pocket" width="32%">
+</p>
+
+<p align="center">
+  <img src="docs/promo/features.png" alt="Everything your printer needs in one app" width="32%">
+  <img src="docs/promo/lock-screen.png" alt="Close the app, keep watching" width="32%">
+  <img src="docs/promo/story.png" alt="Your printer, in your pocket" width="22%">
 </p>
 
 **The Android app for your 3D printer.** Watch, control and look after your printer and BOX from your phone, with safety features that keep watching even when the app is closed.
 
-Works with 3D printers running open source klipper, and with WarRig firmware once it is released. Does NOT work with bambu printers and printers running ValveOil. Auto blocks in place
+Works with 3D printers running open-source Klipper, and with the WarRig Firmware Mod for QIDI printers. It does **not** work with Bambu Lab printers or printers running ValveOil; those are blocked automatically.
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/upcoming-1.4.7-FF8709)
+![Version](https://img.shields.io/badge/upcoming-1.4.8-FF8709)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
 <a href="https://buymeacoffee.com/warrigdev"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge" alt="Buy me a coffee"></a>
@@ -27,7 +32,7 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ## Contents
 
-- [What's new in 1.4.7](#whats-new-in-147)
+- [What's new in 1.4.8](#whats-new-in-148)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -44,17 +49,14 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ---
 
-## What's new in 1.4.7
+## What's new in 1.4.8
 
-Matches WarRig V1.3.56.
+Matches WarRig V1.4.04.
 
-- **Pause at layer.** While printing, pick up to 5 layers where the print pauses, for magnets, nuts or a colour change.
-- **Files show the material a print really uses.** PLA, or PLA/ABS for two, not just filament 1.
-- **More print options.** Clean air, Part ready alert and Auto power off, the same as the printer screen. Print watch on the printer is shown locked until it's ready.
-- **Start options.** Anti-ooze start, Slicer slots and the five Filament & movement switches.
-- **Chamber Z** in the tuning results.
-- **Filament changes are not run-outs.** A colour change no longer sets off the "Filament ran out" alert.
-- **Removed, like on the printer screen:** Skew correction, Tuning tower, Retraction, Firmware retraction and Maker's cloud link off (now LAN only on the printer).
+- **Edit BOX slots on the printer.** Set a slot's material, colour and custom name from the app. It's saved on the printer, so the WarRig screen, OrcaSlicer and QIDI Studio all see the same thing. Only when the printer is idle, with a check that nothing else changed the slot, and a confirm if the spool's tag doesn't match. Needs WarRig V1.4.04 with Q2 firmware 01.01.03.x.
+- **Start .gcode.3mf files.** Files sent from QIDI Studio and OrcaSlicer now start from Files. If a file can't start, the file details say why.
+- **Measured PA.** A new print option that uses the pressure advance you measured on the printer for the print's material.
+- **Update checks** now come from this repository's new name.
 
 ## Supported printers
 
@@ -117,6 +119,7 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 
 ### QIDI BOX and other filament units
 - Every slot, and the external spool, shown as a **3D spool in its real filament colour**, with material, colour name and grams left; the loaded slot is marked IN NOZZLE
+- **Edit slots on the printer** (WarRig V1.4.04): material, colour and custom name, shared with the printer screen, OrcaSlicer and QIDI Studio
 - **Load, unload and eject** filament from your phone. On WarRig printers an ejected slot shows empty until a new spool goes in
 - **External spool:** load, unload, **Feed** (feeds and flushes 80 mm, like Load EXT on the printer screen) and **Retract** (pulls the filament out of the gears without cutting)
 - **Dry while you print**, kept at a safe temperature for the loaded filament
@@ -130,8 +133,9 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - **Happy Hare** MMUs (ERCF, Tradrack, 3MS …) and **AFC** units (Box Turtle, Night Owl …): load, unload, eject, select, edit filament details and drying where fitted
 
 ### Files
-- **Share to print:** use "Share" or "Open with" in your slicer, Drive or file manager to send G-code straight to the printer
-- Upload, then print with one tap
+- **Share to print:** use "Share" or "Open with" in your slicer, Drive or file manager to send G-code or .gcode.3mf files straight to the printer
+- Upload, then print with one tap. If a file can't start, its details say why
+- **Material each print uses** shown on every file (PLA, or PLA/ABS for two)
 - **Search and sort** by name, date, size, print time or filament
 - **Print report:** a photo of the finished print and a Share report button in History
 - Slicer thumbnails, print time and filament use
@@ -164,7 +168,7 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - **App backup and restore:** move all your settings to a new phone, with an optional weekly backup
 - **This print only:** bed mesh, Z tilt, filament reload and "back to the tube" for one print, applied by the printer screen
 - **Start modes** (Stock, Quick, Fastest, Custom), the same as the printer screen
-- **Print options** shared with the printer screen and the OrcaSlicer plugin, kept in step live: bed mesh choice, Z tilt before the nozzle clean, TPU speed, first layer bed boost per plate, heat soak, power-loss resume, light off after print, Clean air, Part ready alert, Auto power off, Anti-ooze start, Slicer slots, Filament & movement, timelapse, build plate and plate offsets, and the system switches including Faster probing moves
+- **Print options** shared with the printer screen and the OrcaSlicer plugin, kept in step live: bed mesh choice, Z tilt before the nozzle clean, TPU speed, first layer bed boost per plate, heat soak, Measured PA, power-loss resume, light off after print, Clean air, Part ready alert, Auto power off, Anti-ooze start, Slicer slots, Filament & movement, timelapse, build plate and plate offsets, and the system switches including Faster probing moves
 - **Automatic update check** when the app opens; updates download in the app and the old file is deleted after installing
 
 ---
@@ -284,8 +288,11 @@ Snapshots, clips, backups and timelapses are saved to your phone's **Pictures, M
 **Pairing code finds nothing**
 - Make sure the phone is on the same Wi-Fi as the printer and the code matches the printer screen exactly.
 
+**Start print is greyed out**
+- The file details say why, for example Klipper isn't ready or a print is already running. Only .gcode and .gcode.3mf files can be printed.
+
 **BOX slot shows the wrong colour**
-- The colour comes from the BOX (RFID or saved setting). Tap the refresh button on the BOX page, or set the spool on the printer.
+- The colour comes from the BOX (RFID or saved setting). Tap the refresh button on the BOX page, or open the slot and tap **Edit** to set it on the printer (WarRig V1.4.04).
 
 ---
 
