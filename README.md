@@ -21,7 +21,7 @@
 Works with 3D printers running open-source Klipper, and with the WarRig Firmware Mod for QIDI printers. It does **not** work with Bambu Lab printers or printers running unsupported third-party firmware; those are blocked automatically.
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/upcoming-1.4.8-FF8709)
+![Version](https://img.shields.io/badge/upcoming-1.4.9-FF8709)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
 <a href="https://buymeacoffee.com/warrigdev"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge" alt="Buy me a coffee"></a>
@@ -32,7 +32,7 @@ Works with 3D printers running open-source Klipper, and with the WarRig Firmware
 
 ## Contents
 
-- [What's new in 1.4.8](#whats-new-in-148)
+- [What's new in 1.4.9](#whats-new-in-149)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -49,14 +49,8 @@ Works with 3D printers running open-source Klipper, and with the WarRig Firmware
 
 ---
 
-## What's new in 1.4.8
+## What's new in 1.4.9
 
-Matches WarRig V1.4.04.
-
-- **Edit BOX slots on the printer.** Set a slot's material, colour and custom name from the app. It's saved on the printer, so the WarRig screen, OrcaSlicer and QIDI Studio all see the same thing. Only when the printer is idle, with a check that nothing else changed the slot, and a confirm if the spool's tag doesn't match. Needs WarRig V1.4.04 with Q2 firmware 01.01.03.x.
-- **Start .gcode.3mf files.** Files sent from QIDI Studio and OrcaSlicer now start from Files. If a file can't start, the file details say why.
-- **Measured PA.** A new print option that uses the pressure advance you measured on the printer for the print's material.
-- **Update checks** now come from this repository's new name.
 - **Stronger check for unsupported third-party firmware.** It now covers the QIDI Q2 and Q2C too.
 
 ## Supported printers
