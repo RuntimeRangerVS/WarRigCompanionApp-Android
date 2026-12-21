@@ -21,7 +21,7 @@
 Works with 3D printers running open-source Klipper, and with the WarRig Firmware Mod for QIDI printers. It does **not** work with Bambu Lab printers or printers running unsupported third-party firmware; those are blocked automatically.
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/upcoming-1.4.9-FF8709)
+![Version](https://img.shields.io/badge/upcoming-1.5.0-FF8709)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
 <a href="https://buymeacoffee.com/warrigdev"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge" alt="Buy me a coffee"></a>
@@ -32,7 +32,7 @@ Works with 3D printers running open-source Klipper, and with the WarRig Firmware
 
 ## Contents
 
-- [What's new in 1.4.9](#whats-new-in-149)
+- [What's new in 1.5.0](#whats-new-in-150)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -49,9 +49,12 @@ Works with 3D printers running open-source Klipper, and with the WarRig Firmware
 
 ---
 
-## What's new in 1.4.9
+## What's new in 1.5.0
 
-- **Stronger check for unsupported third-party firmware.** It now covers the QIDI Q2 and Q2C too.
+Matches WarRig V1.4.17 and the WarRig OrcaSlicer plugin 1.8.4.
+
+- **Start print matches the material first.** A PLA filament only goes to a PLA slot. Colour only settles a tie between slots with the same material.
+- **No more guessing.** If two slots match equally, or none has the material, the app says so and you choose the slot.
 
 ## Supported printers
 
@@ -122,7 +125,7 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - **Auto-dry:** starts the dryer when humidity goes over your limit, for a set time
 - Humidity and temperature for each BOX
 - **Scan a spool** barcode or QR code, and **NFC spool tags** to set a slot with a tap
-- Pick which slot each colour of a print uses, matched automatically by colour and material
+- Pick which slot each filament of a print uses, matched automatically by material first; an exact colour settles a tie
 - **Grams left on every slot** as counted by the printer screen, spool notes, and **low-filament warnings**
 - Supports up to 4 BOXes (16 slots)
 - **Happy Hare** MMUs (ERCF, Tradrack, 3MS …) and **AFC** units (Box Turtle, Night Owl …): load, unload, eject, select, edit filament details and drying where fitted
