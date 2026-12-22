@@ -4,8 +4,8 @@
 
 <p align="center">
   <img alt="Android" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white">
-  <img alt="Version" src="https://img.shields.io/badge/upcoming-1.5.1-16a99c">
-  <img alt="Printers" src="https://img.shields.io/badge/printers-QIDI%20%7C%20Klipper-16a99c">
+  <img alt="Version" src="https://img.shields.io/badge/upcoming-1.5.2-FF8709">
+  <img alt="Printers" src="https://img.shields.io/badge/printers-QIDI%20%7C%20Klipper-FF8709">
   <img alt="Languages" src="https://img.shields.io/badge/languages-5-555">
   <img alt="License" src="https://img.shields.io/badge/license-All%20rights%20reserved-555">
   <a href="https://buymeacoffee.com/warrigdev"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy%20me%20a%20coffee-support%20WarRig-ffdd00?logo=buymeacoffee&logoColor=black"></a>
@@ -25,18 +25,14 @@ open-source Klipper, and with the [WarRig Firmware Mod](https://github.com/Runti
 
 <p align="center"><img src="docs/images/gallery.png" alt="Pages of WarRig Companion" width="100%"></p>
 
-[What's new](#whats-new-in-151) · [Compatibility](#compatibility) · [Install](#install) · [Features](#features) ·
+[What's new](#whats-new-in-152) · [Compatibility](#compatibility) · [Install](#install) · [Features](#features) ·
 [Good to know](#good-to-know) · [FAQ](#faq) · [License](#license)
 
-## What's new in 1.5.1
+## What's new in 1.5.2
 
-<img src="docs/images/whats-new-look.png" alt="Day, Night, colours and Classic" width="49%"> <img src="docs/images/whats-new-print.png" alt="Printing, Start print, BOX and Calibration" width="49%">
-
-- **Studio 3D look:** the whole app now matches the new WarRig printer screen.
-- **Settings › Look:** Day, Night or Same as phone, 12 colours, or keep the Classic look.
-- **Home:** the part fills in on the plate as it prints.
-- **Start print:** a full page with the part, its details and every loaded spool to pick from.
-- **Chamber light** is now on Control › Temperature.
+- **The original WarRig look is back:** dark and orange on every page.
+- **Removed:** the Studio 3D look, its colours and the Settings › Look page.
+- **Start print** is a pop-up again, with the same checks before it starts.
 
 ## Compatibility
 
@@ -76,7 +72,7 @@ then edit the printer and fill in **Away from home**. Only Tailscale and https a
 | **Camera** | Live view with zoom, snapshots, video clips, floating window, resolution and frame rate |
 | **Print farm** | All your printers at a glance, print on several, pause all, lights off |
 | **Files** | Phone, USB and printer files, search and sort, layer preview, share to print from your slicer, timelapses |
-| **Start print** | Part, time and filament, material-first spool matching, pause at layer, options for this print only |
+| **Start print** | Time and filament, material-first spool matching, pause at layer, options for this print only |
 | **BOX** | Up to 4 BOXes: load, unload, eject, edit slots, dry (also while printing), auto-dry, scan or tap a spool tag |
 | **Control** | Nozzle, bed, chamber, fans, preheat, light, move and home, extrude |
 | **Calibration** | Full auto, bed level and mesh, Z tilt, Z offset, bed screws, input shaper, PID, pressure advance, flow, self test |
